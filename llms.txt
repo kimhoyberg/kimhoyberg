@@ -26,6 +26,7 @@ En hjemmeside, der viser, hvem virksomheden er, og hvad den laver. Fra opstart t
 ### Automatisk annoncering for Viborg Caravan Center
 - Type: Kundeprojekt, automatisering
 - Kunde: Viborg Caravan Center, forhandler af campingvogne
+- År: 2025
 - Teknologi: Python, Playwright, GitHub Actions, XML-feed
 - Link: https://github.com/kimhoyberg/gog-feed (kildekode)
 

@@ -28,9 +28,9 @@ h2 { font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color:
 h3 { font-size: 1.05rem; margin: 0 0 .5rem; }
 article { margin: 0 0 2.25rem; }
 article p { margin: 0; }
-dl { display: grid; grid-template-columns: 7rem 1fr; gap: .1rem 1rem; margin: 0 0 .75rem; font-size: .92rem; }
+dl { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: .1rem 1rem; margin: 0 0 .75rem; font-size: .92rem; }
 dt { color: #777; }
-dd { margin: 0; }
+dd { margin: 0; overflow-wrap: anywhere; }
 a { color: inherit; text-decoration-color: #bbb; text-underline-offset: 3px; }
 a:hover { text-decoration-color: currentColor; }
 @media (prefers-color-scheme: dark) {

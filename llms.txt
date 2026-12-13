@@ -2,8 +2,11 @@
 
 > Mit digitale værksted. Kim Hoyberg bygger hjemmesider, automatiseringer og små digitale værktøjer, ofte ved hjælp af AI. Siden er på dansk.
 
+- Fokus: AI
 - Hjemmeside: https://kimhoyberg.com/
+- GitHub: https://github.com/kimhoyberg
 - E-mail: hey@kimhoyberg.com
+- Senest opdateret: 13. december 2026
 
 ## Projekter
 

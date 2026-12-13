@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kim Hoyberg</title>
-<meta name="description" content="Mit digitale værksted.">
+<meta name="description" content="Kim Hoyberg bygger hjemmesider, automatiseringer og små digitale værktøjer. Oversigt over projekter og kontakt.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kim Hoyberg">
 <meta property="og:locale" content="da_DK">
@@ -15,27 +15,86 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Mit digitale værksted.">
-<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="Hele siden som Markdown">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Kim Hoyberg",
+  "url": "https://kimhoyberg.com/",
+  "email": "mailto:hey@kimhoyberg.com",
+  "knowsAbout": ["Webudvikling", "Framer", "Automatisering", "AI"],
+  "subjectOf": [
+    {"@type": "WebSite", "name": "Tager AI dit job?", "url": "https://tageraimitjob.dk"},
+    {"@type": "WebSite", "name": "Byens Entreprenør", "url": "https://byensentreprenor.dk"},
+    {"@type": "SoftwareSourceCode", "name": "gog-feed", "codeRepository": "https://github.com/kimhoyberg/gog-feed"},
+    {"@type": "WebSite", "name": "Viborg Caravan Center", "url": "https://viborg-caravancenter.dk"}
+  ]
+}
+</script>
 </head>
 <body>
 <main>
-  <nav><a href="./" aria-label="Til forsiden"><svg viewBox="0 0 32 19" aria-hidden="true"><rect x="0.75" y="0.75" width="30.5" height="17.5" rx="8.75" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="9.5" cy="9.5" r="5" fill="currentColor"/></svg></a></nav>
-  <h1>Mit digitale værksted</h1>
-  <ul class="list block">
-    <li><a href="aktier/">Aktier</a></li>
-    <li><a href="mindre-er-nok/">Mindre er nok</a></li>
-    <li><a href="tager-ai-dit-job/">Tager AI dit job?</a></li>
-    <li><a href="byens-entreprenor/">Hjemmeside til virksomhed</a></li>
-    <li><a href="automatisk-annoncering/">Automatisk annoncering</a></li>
-    <li><a href="viborg-caravancenter/">Hjemmeside med CMS</a></li>
-  </ul>
-  <footer>
-    <p><a href="mailto:hey@kimhoyberg.com">hey@kimhoyberg.com</a></p>
-  </footer>
+
+<h1>Kim Hoyberg</h1>
+<p>Mit digitale værksted. Jeg bygger hjemmesider, automatiseringer og små digitale værktøjer, ofte ved hjælp af AI.</p>
+
+<h2>Projekter</h2>
+
+<article id="tager-ai-dit-job">
+<h3>Tager AI dit job?</h3>
+<dl>
+<dt>Type</dt><dd>Eget projekt (weekendprojekt)</dd>
+<dt>År</dt><dd>2026</dd>
+<dt>Link</dt><dd><a href="https://tageraimitjob.dk">https://tageraimitjob.dk</a></dd>
+</dl>
+<p>En side, der holder øje med, hvordan AI påvirker det danske arbejdsmarked, og samler tallene ét sted. Projektet begyndte med et simpelt spørgsmål.</p>
+</article>
+
+<article id="byens-entreprenor">
+<h3>Hjemmeside til Byens Entreprenør</h3>
+<dl>
+<dt>Type</dt><dd>Kundeprojekt, hjemmeside</dd>
+<dt>Kunde</dt><dd>Byens Entreprenør, en lokal entreprenørvirksomhed</dd>
+<dt>År</dt><dd>2026</dd>
+<dt>Teknologi</dt><dd>Framer</dd>
+<dt>Link</dt><dd><a href="https://byensentreprenor.dk">https://byensentreprenor.dk</a></dd>
+</dl>
+<p>En hjemmeside, der viser, hvem virksomheden er, og hvad den laver. Fra opstart til online på tre uger.</p>
+</article>
+
+<article id="automatisk-annoncering">
+<h3>Automatisk annoncering for Viborg Caravan Center</h3>
+<dl>
+<dt>Type</dt><dd>Kundeprojekt, automatisering</dd>
+<dt>Kunde</dt><dd>Viborg Caravan Center, forhandler af campingvogne</dd>
+<dt>Teknologi</dt><dd>Python, Playwright, GitHub Actions, XML-feed</dd>
+<dt>Link</dt><dd><a href="https://github.com/kimhoyberg/gog-feed">https://github.com/kimhoyberg/gog-feed</a> (kildekode)</dd>
+</dl>
+<p>Et program, der hver time henter lageret fra kundens hjemmeside og automatisk opretter og opdaterer annoncerne på GulogGratis. Før blev hver campingvogn oprettet i hånden. Bygger på samme data som hjemmesiden nedenfor.</p>
+</article>
+
+<article id="viborg-caravancenter">
+<h3>Hjemmeside til Viborg Caravan Center</h3>
+<dl>
+<dt>Type</dt><dd>Kundeprojekt, hjemmeside med CMS</dd>
+<dt>Kunde</dt><dd>Viborg Caravan Center, forhandler af campingvogne</dd>
+<dt>År</dt><dd>2025</dd>
+<dt>Teknologi</dt><dd>Framer, Framer CMS</dd>
+<dt>Link</dt><dd><a href="https://viborg-caravancenter.dk">https://viborg-caravancenter.dk</a></dd>
+</dl>
+<p>En hjemmeside med indbygget CMS, hvor kunden selv opretter og redigerer de vogne, der er til salg. Samme data bruges til den automatiske annoncering ovenfor.</p>
+</article>
+
+<h2>Kontakt</h2>
+<p>E-mail: <a href="mailto:hey@kimhoyberg.com">hey@kimhoyberg.com</a></p>
+
+<h2>Om denne side</h2>
+<p>Siden er skrevet som ren tekst uden design, så den er nem at læse for både mennesker og sprogmodeller. Samme indhold findes som Markdown på <a href="https://kimhoyberg.com/llms.txt">https://kimhoyberg.com/llms.txt</a>.</p>
+
 </main>
 </body>
 </html>

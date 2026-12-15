@@ -5,7 +5,6 @@
 - Fokus: AI
 - Hjemmeside: https://kimhoyberg.com/
 - GitHub: https://github.com/kimhoyberg
-- E-mail: hey@kimhoyberg.com
 - Senest opdateret: 13. december 2026
 
 ## Projekter
@@ -44,6 +43,3 @@ Et program, der hver time henter lageret fra kundens hjemmeside og automatisk op
 
 En hjemmeside med indbygget CMS, hvor kunden selv opretter og redigerer de vogne, der er til salg. Samme data bruges til den automatiske annoncering ovenfor.
 
-## Kontakt
-
-E-mail: hey@kimhoyberg.com

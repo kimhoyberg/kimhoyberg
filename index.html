@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kim Hoyberg</title>
-<meta name="description" content="Kim Hoyberg bygger hjemmesider, automatiseringer og små digitale værktøjer. Oversigt over projekter.">
+<meta name="description" content="Kim Hoyberg bygger hjemmesider, automatiseringer og små digitale værktøjer. Oversigt over projekter og kontakt.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kim Hoyberg">
 <meta property="og:locale" content="da_DK">
@@ -21,19 +21,48 @@
 <style>
 @font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url("fonts/inter-400.woff2") format("woff2"); }
 @font-face { font-family: "Inter"; font-weight: 700; font-display: swap; src: url("fonts/inter-700.woff2") format("woff2"); }
-body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; max-width: 38rem; margin: 0 auto; padding: 4rem 1.25rem; font-size: 16px; line-height: 1.6; color: #1a1a1a; background: #fff; }
-h1 { font-size: 1.6rem; margin: 0 0 .25rem; }
-h1 + p { margin-top: 0; color: #555; }
-h1 + p + dl { margin-top: 1rem; }
-h2 { font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: #777; font-weight: 400; margin: 3rem 0 1.5rem; }
-h3 { font-size: 1.05rem; margin: 0 0 1.5rem; }
-article { margin: 0 0 1.5rem; }
-article p { margin: 0; }
-dl { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: .1rem 1rem; margin: 0 0 .75rem; font-size: .92rem; }
-dt { color: #777; }
-dd { margin: 0; overflow-wrap: anywhere; }
-a { color: inherit; text-decoration-color: #bbb; text-underline-offset: 3px; }
+@font-face { font-family: "Plex Mono"; font-weight: 400; font-display: swap; src: url("fonts/plex-mono-400.woff2") format("woff2"); }
+
+:root {
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: "Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --ink: #111;
+  --muted: #8a8a8a;
+  --line: #c4c4c4;
+  --pad: clamp(1.25rem, 8vw, 8rem);
+  --gap: 1.5rem;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6; }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { text-decoration-color: currentColor; }
+
+/* Monospace-lag: små versaler med luft mellem bogstaverne */
+.mono, dl, h2 { font-family: var(--mono); font-size: .8125rem; line-height: 1.7; font-weight: 400; }
+.label, dt, h2 { text-transform: uppercase; letter-spacing: .06em; }
+.muted, dt, h2 { color: var(--muted); }
+
+/* Første skærm */
+.hero { padding: var(--pad); padding-bottom: 4rem; }
+.hero > :not(h1) { max-width: 44rem; }
+.hero h1 { margin: 0 0 4rem; font-weight: 400; font-size: clamp(2.75rem, 7vw, 6.5rem); line-height: 1.02; letter-spacing: -.025em; }
+.hero .mono p { margin: 0; }
+.nowrap { white-space: nowrap; }
+
+ul { list-style: none; margin: 0; padding: 0; }
+
+/* Projekter */
+.projects { padding: 0 var(--pad) 6rem; max-width: calc(44rem + 2 * var(--pad)); }
+h2 { margin: 0 0 var(--gap); padding-top: 3rem; border-top: 1px solid #e6e6e6; }
+article { margin: 0 0 3.5rem; }
+article h3 { margin: 0 0 .75rem; font-weight: 400; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; letter-spacing: -.015em; }
+article p { margin: 0 0 1rem; font-size: 1.0625rem; }
+dl { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0 1rem; margin: 0; align-content: start; }
+dd { margin: 0; overflow-wrap: anywhere; }
+
+footer { padding: 0 var(--pad) var(--pad); max-width: calc(44rem + 2 * var(--pad)); }
+footer p { margin: 0; max-width: 60em; }
 </style>
 <link rel="canonical" href="https://kimhoyberg.com/">
 <link rel="alternate" type="text/markdown" href="llms.txt" title="Hele siden som Markdown">
@@ -43,6 +72,7 @@ a:hover { text-decoration-color: currentColor; }
   "@type": "Person",
   "name": "Kim Hoyberg",
   "url": "https://kimhoyberg.com/",
+  "email": "mailto:hey@kimhoyberg.com",
   "knowsAbout": ["AI"],
   "sameAs": ["https://github.com/kimhoyberg"],
   "subjectOf": [
@@ -55,67 +85,81 @@ a:hover { text-decoration-color: currentColor; }
 </script>
 </head>
 <body>
-<main>
 
-<h1>Kim Hoyberg</h1>
-<p>Mit digitale værksted. Jeg bygger hjemmesider, automatiseringer og små digitale værktøjer, ofte ved hjælp af AI.</p>
-<dl>
-<dt>Fokus</dt><dd>AI</dd>
-<dt>GitHub</dt><dd><a href="https://github.com/kimhoyberg">https://github.com/kimhoyberg</a></dd>
-</dl>
+<header class="hero">
+  <h1>Kim bygger ting <span class="nowrap">med AI.</span></h1>
 
+  <div class="mono">
+    <p class="muted label">Links</p>
+    <ul>
+      <li><a href="mailto:hey@kimhoyberg.com">hey@kimhoyberg.com</a></li>
+      <li><a href="https://github.com/kimhoyberg">GitHub</a></li>
+      <li><a href="llms.txt">Siden som Markdown</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="projects">
 <h2>Projekter</h2>
 
 <article id="tager-ai-dit-job">
-<h3>Tager AI dit job?</h3>
-<dl>
-<dt>Type</dt><dd>Eget projekt (weekendprojekt)</dd>
-<dt>År</dt><dd>2026</dd>
-<dt>Link</dt><dd><a href="https://tageraimitjob.dk">https://tageraimitjob.dk</a></dd>
-</dl>
-<p>En side, der holder øje med, hvordan AI påvirker det danske arbejdsmarked, og samler tallene ét sted. Projektet begyndte med et simpelt spørgsmål.</p>
+  <div>
+    <h3>Tager AI dit job?</h3>
+    <p>En side, der holder øje med, hvordan AI påvirker det danske arbejdsmarked, og samler tallene ét sted. Projektet begyndte med et simpelt spørgsmål.</p>
+  </div>
+  <dl>
+    <dt>År</dt><dd>2026</dd>
+    <dt>Type</dt><dd>Eget projekt</dd>
+    <dt>Link</dt><dd><a href="https://tageraimitjob.dk">tageraimitjob.dk</a></dd>
+  </dl>
 </article>
 
 <article id="byens-entreprenor">
-<h3>Hjemmeside til Byens Entreprenør</h3>
-<dl>
-<dt>Type</dt><dd>Kundeprojekt, hjemmeside</dd>
-<dt>Kunde</dt><dd>Byens Entreprenør, en lokal entreprenørvirksomhed</dd>
-<dt>År</dt><dd>2026</dd>
-<dt>Teknologi</dt><dd>Framer</dd>
-<dt>Link</dt><dd><a href="https://byensentreprenor.dk">https://byensentreprenor.dk</a></dd>
-</dl>
-<p>En hjemmeside, der viser, hvem virksomheden er, og hvad den laver. Fra opstart til online på tre uger.</p>
+  <div>
+    <h3>Hjemmeside til Byens Entreprenør</h3>
+    <p>En hjemmeside, der viser, hvem virksomheden er, og hvad den laver. Fra opstart til online på tre uger.</p>
+  </div>
+  <dl>
+    <dt>År</dt><dd>2026</dd>
+    <dt>Type</dt><dd>Kundeprojekt, hjemmeside</dd>
+    <dt>Kunde</dt><dd>Byens Entreprenør</dd>
+    <dt>Teknologi</dt><dd>Framer</dd>
+    <dt>Link</dt><dd><a href="https://byensentreprenor.dk">byensentreprenor.dk</a></dd>
+  </dl>
 </article>
 
 <article id="automatisk-annoncering">
-<h3>Automatisk annoncering for Viborg Caravan Center</h3>
-<dl>
-<dt>Type</dt><dd>Kundeprojekt, automatisering</dd>
-<dt>Kunde</dt><dd>Viborg Caravan Center, forhandler af campingvogne</dd>
-<dt>År</dt><dd>2025</dd>
-<dt>Teknologi</dt><dd>Python, Playwright, GitHub Actions, XML-feed</dd>
-<dt>Link</dt><dd><a href="https://github.com/kimhoyberg/gog-feed">https://github.com/kimhoyberg/gog-feed</a> (kildekode)</dd>
-</dl>
-<p>Et program, der hver time henter lageret fra kundens hjemmeside og automatisk opretter og opdaterer annoncerne på GulogGratis. Før blev hver campingvogn oprettet i hånden. Bygger på samme data som hjemmesiden nedenfor.</p>
+  <div>
+    <h3>Automatisk annoncering for Viborg Caravan Center</h3>
+    <p>Et program, der hver time henter lageret fra kundens hjemmeside og automatisk opretter og opdaterer annoncerne på GulogGratis. Før blev hver campingvogn oprettet i hånden. Bygger på samme data som hjemmesiden nedenfor.</p>
+  </div>
+  <dl>
+    <dt>År</dt><dd>2025</dd>
+    <dt>Type</dt><dd>Kundeprojekt, automatisering</dd>
+    <dt>Kunde</dt><dd>Viborg Caravan Center</dd>
+    <dt>Teknologi</dt><dd>Python, Playwright, GitHub Actions, XML-feed</dd>
+    <dt>Kildekode</dt><dd><a href="https://github.com/kimhoyberg/gog-feed">github.com/kimhoyberg/gog-feed</a></dd>
+  </dl>
 </article>
 
 <article id="viborg-caravancenter">
-<h3>Hjemmeside til Viborg Caravan Center</h3>
-<dl>
-<dt>Type</dt><dd>Kundeprojekt, hjemmeside med CMS</dd>
-<dt>Kunde</dt><dd>Viborg Caravan Center, forhandler af campingvogne</dd>
-<dt>År</dt><dd>2025</dd>
-<dt>Teknologi</dt><dd>Framer, Framer CMS</dd>
-<dt>Link</dt><dd><a href="https://viborg-caravancenter.dk">https://viborg-caravancenter.dk</a></dd>
-</dl>
-<p>En hjemmeside med indbygget CMS, hvor kunden selv opretter og redigerer de vogne, der er til salg. Samme data bruges til den automatiske annoncering ovenfor.</p>
+  <div>
+    <h3>Hjemmeside til Viborg Caravan Center</h3>
+    <p>En hjemmeside med indbygget CMS, hvor kunden selv opretter og redigerer de vogne, der er til salg. Samme data bruges til den automatiske annoncering ovenfor.</p>
+  </div>
+  <dl>
+    <dt>År</dt><dd>2025</dd>
+    <dt>Type</dt><dd>Kundeprojekt, hjemmeside med CMS</dd>
+    <dt>Kunde</dt><dd>Viborg Caravan Center</dd>
+    <dt>Teknologi</dt><dd>Framer, Framer CMS</dd>
+    <dt>Link</dt><dd><a href="https://viborg-caravancenter.dk">viborg-caravancenter.dk</a></dd>
+  </dl>
 </article>
-
-<h2>Om denne side</h2>
-<p>Siden er skrevet som ren tekst med et minimum af design, så den er nem at læse for både mennesker og sprogmodeller. Samme indhold findes som Markdown på <a href="https://kimhoyberg.com/llms.txt">https://kimhoyberg.com/llms.txt</a>.</p>
-<p>Senest opdateret: <time datetime="2026-12-20">20. december 2026</time></p>
-
 </main>
+
+<footer class="mono muted">
+  <p>Siden er skrevet som ren tekst, så den er nem at læse for både mennesker og sprogmodeller. Samme indhold findes som <a href="llms.txt">Markdown</a>. Senest opdateret <time datetime="2026-12-21">21. december 2026</time>.</p>
+</footer>
+
 </body>
 </html>

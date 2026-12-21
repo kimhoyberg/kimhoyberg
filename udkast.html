@@ -33,7 +33,7 @@ a:hover { text-decoration-color: currentColor; }
 .muted, dt, h2 { color: var(--muted); }
 
 /* Første skærm */
-.hero { padding: var(--pad); padding-bottom: 4rem; }
+.hero { padding: var(--pad); padding-bottom: 4rem; max-width: calc(44rem + 2 * var(--pad)); }
 .hero h1 { margin: 0 0 1rem; font-weight: 400; font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.05; letter-spacing: -.025em; }
 .hero .lede { margin: 0 0 4rem; max-width: 30em; font-size: 1.125rem; color: #555; }
 .hero .cols p { margin: 0; }
@@ -41,28 +41,27 @@ a:hover { text-decoration-color: currentColor; }
 .cols { display: grid; grid-template-columns: 1fr; gap: var(--gap); }
 @media (min-width: 720px) {
   .cols { grid-template-columns: 1fr 1fr; }
-  article dl { order: -1; grid-template-columns: 9rem minmax(0, 1fr); }
 }
 ul { list-style: none; margin: 0; padding: 0; }
 
 /* Projekter */
-.projects { padding: 0 var(--pad) 6rem; }
+.projects { padding: 0 var(--pad) 6rem; max-width: calc(44rem + 2 * var(--pad)); }
 h2 { margin: 0 0 var(--gap); padding-top: 3rem; border-top: 1px solid #e6e6e6; }
-article { margin: 0 0 4rem; }
-article h3 { margin: 0 0 1rem; font-weight: 400; font-size: clamp(1.5rem, 3vw, 2.25rem); line-height: 1.2; letter-spacing: -.015em; max-width: 24ch; }
-article p { margin: 0 0 var(--gap); font-size: 1.0625rem; max-width: 34em; }
+article { margin: 0 0 3.5rem; }
+article h3 { margin: 0 0 .75rem; font-weight: 400; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; letter-spacing: -.015em; }
+article p { margin: 0 0 1rem; font-size: 1.0625rem; }
 dl { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0 1rem; margin: 0; align-content: start; }
 dd { margin: 0; overflow-wrap: anywhere; }
 
-footer { padding: 0 var(--pad) var(--pad); }
+footer { padding: 0 var(--pad) var(--pad); max-width: calc(44rem + 2 * var(--pad)); }
 footer p { margin: 0; max-width: 60em; }
 </style>
 </head>
 <body>
 
 <header class="hero">
-  <h1>Kim Hoyberg</h1>
-  <p class="lede">Digitalt værksted. Jeg bygger hjemmesider, automatiseringer og små digitale værktøjer, ofte med hjælp fra AI.</p>
+  <h1>Et lille digitalt værksted.</h1>
+  <p class="lede">Kim Hoyberg. Jeg bygger hjemmesider, automatiseringer og små digitale værktøjer, ofte med hjælp fra AI.</p>
 
   <div class="cols mono">
     <div>
@@ -87,7 +86,7 @@ footer p { margin: 0; max-width: 60em; }
 <main class="projects">
 <h2>Projekter</h2>
 
-<article id="tager-ai-dit-job" class="cols">
+<article id="tager-ai-dit-job">
   <div>
     <h3>Tager AI dit job?</h3>
     <p>En side, der holder øje med, hvordan AI påvirker det danske arbejdsmarked, og samler tallene ét sted. Projektet begyndte med et simpelt spørgsmål.</p>
@@ -99,7 +98,7 @@ footer p { margin: 0; max-width: 60em; }
   </dl>
 </article>
 
-<article id="byens-entreprenor" class="cols">
+<article id="byens-entreprenor">
   <div>
     <h3>Hjemmeside til Byens Entreprenør</h3>
     <p>En hjemmeside, der viser, hvem virksomheden er, og hvad den laver. Fra opstart til online på tre uger.</p>
@@ -113,7 +112,7 @@ footer p { margin: 0; max-width: 60em; }
   </dl>
 </article>
 
-<article id="automatisk-annoncering" class="cols">
+<article id="automatisk-annoncering">
   <div>
     <h3>Automatisk annoncering for Viborg Caravan Center</h3>
     <p>Et program, der hver time henter lageret fra kundens hjemmeside og automatisk opretter og opdaterer annoncerne på GulogGratis. Før blev hver campingvogn oprettet i hånden. Bygger på samme data som hjemmesiden nedenfor.</p>
@@ -127,7 +126,7 @@ footer p { margin: 0; max-width: 60em; }
   </dl>
 </article>
 
-<article id="viborg-caravancenter" class="cols">
+<article id="viborg-caravancenter">
   <div>
     <h3>Hjemmeside til Viborg Caravan Center</h3>
     <p>En hjemmeside med indbygget CMS, hvor kunden selv opretter og redigerer de vogne, der er til salg. Samme data bruges til den automatiske annoncering ovenfor.</p>

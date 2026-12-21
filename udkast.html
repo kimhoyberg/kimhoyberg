@@ -28,14 +28,15 @@ a { color: inherit; text-decoration: underline; text-decoration-color: var(--lin
 a:hover { text-decoration-color: currentColor; }
 
 /* Monospace-lag: små versaler med luft mellem bogstaverne */
-.mono, .mono a, dl, h2 { font-family: var(--mono); font-size: .8125rem; line-height: 1.7; text-transform: uppercase; letter-spacing: .06em; font-weight: 400; }
+.mono, dl, h2 { font-family: var(--mono); font-size: .8125rem; line-height: 1.7; font-weight: 400; }
+.label, dt, h2 { text-transform: uppercase; letter-spacing: .06em; }
 .muted, dt, h2 { color: var(--muted); }
 
 /* Første skærm */
-.hero { min-height: 100svh; padding: var(--pad); padding-bottom: 3rem; display: flex; flex-direction: column; justify-content: space-between; gap: 4rem; }
-.hero h1 { margin: auto 0; max-width: 19ch; font-weight: 400; font-size: clamp(2.5rem, 7.5vw, 6rem); line-height: 1.08; letter-spacing: -.025em; }
-.hero h1 a { text-decoration-thickness: .06em; text-underline-offset: .12em; }
-.hero p { margin: 0; }
+.hero { padding: var(--pad); padding-bottom: 4rem; }
+.hero h1 { margin: 0 0 1rem; font-weight: 400; font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.05; letter-spacing: -.025em; }
+.hero .lede { margin: 0 0 4rem; max-width: 30em; font-size: 1.125rem; color: #555; }
+.hero .cols p { margin: 0; }
 
 .cols { display: grid; grid-template-columns: 1fr; gap: var(--gap); }
 @media (min-width: 720px) {
@@ -52,7 +53,6 @@ article h3 { margin: 0 0 1rem; font-weight: 400; font-size: clamp(1.5rem, 3vw, 2
 article p { margin: 0 0 var(--gap); font-size: 1.0625rem; max-width: 34em; }
 dl { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0 1rem; margin: 0; align-content: start; }
 dd { margin: 0; overflow-wrap: anywhere; }
-dd a { text-transform: none; letter-spacing: 0; }
 
 footer { padding: 0 var(--pad) var(--pad); }
 footer p { margin: 0; max-width: 60em; }
@@ -61,13 +61,12 @@ footer p { margin: 0; max-width: 60em; }
 <body>
 
 <header class="hero">
-  <p class="mono">Kim Hoyberg. Digitalt værksted. Fokus: AI.</p>
-
-  <h1>Kim bygger <a href="#byens-entreprenor">hjemmesider</a>, <a href="#automatisk-annoncering">automatiseringer</a> og små <a href="#tager-ai-dit-job">digitale værktøjer</a>.</h1>
+  <h1>Kim Hoyberg</h1>
+  <p class="lede">Digitalt værksted. Jeg bygger hjemmesider, automatiseringer og små digitale værktøjer, ofte med hjælp fra AI.</p>
 
   <div class="cols mono">
     <div>
-      <p class="muted">Projekter</p>
+      <p class="muted label">Projekter</p>
       <ul>
         <li><a href="#tager-ai-dit-job">Tager AI dit job?</a></li>
         <li><a href="#byens-entreprenor">Byens Entreprenør</a></li>
@@ -76,7 +75,7 @@ footer p { margin: 0; max-width: 60em; }
       </ul>
     </div>
     <div>
-      <p class="muted">Andre steder</p>
+      <p class="muted label">Andre steder</p>
       <ul>
         <li><a href="https://github.com/kimhoyberg">GitHub</a></li>
         <li><a href="llms.txt">Siden som Markdown</a></li>

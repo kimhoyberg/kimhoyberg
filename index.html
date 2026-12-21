@@ -43,10 +43,12 @@ a:hover { text-decoration-color: currentColor; }
 .label, dt { text-transform: uppercase; letter-spacing: .06em; }
 .muted, dt { color: var(--muted); }
 
-/* Første skærm */
-.hero { padding: calc(var(--pad) * 2) var(--pad) 4rem; }
-/* Så meget luft over titlen, at projekt to ikke kan ses på første skærm */
-.hero { padding-top: max(calc(var(--pad) * 2), calc(100vh - 39.5rem)); padding-top: max(calc(var(--pad) * 2), calc(100lvh - 39.5rem)); }
+main { padding: 0 var(--pad) 6rem; }
+
+/* Første skærm: titel, mail og første projekt. Den er mindst lige så høj som skærmen,
+   og indholdet står i bunden, så projekt to altid begynder under kanten. */
+.fold { min-height: calc(100vh + 1.5rem); min-height: calc(100lvh + 1.5rem); display: flex; flex-direction: column; justify-content: flex-end; }
+.hero { padding: calc(var(--pad) * 2) 0 4rem; }
 
 .hero > :not(h1) { max-width: 44rem; }
 .hero h1 { margin: 0 0 8rem; font-weight: 400; font-size: clamp(2.75rem, 7vw, 6.5rem); line-height: 1.02; letter-spacing: -.025em; }
@@ -56,8 +58,8 @@ a:hover { text-decoration-color: currentColor; }
 ul { list-style: none; margin: 0; padding: 0; }
 
 /* Projekter */
-.projects { padding: 0 var(--pad) 6rem; max-width: calc(44rem + 2 * var(--pad)); }
-.projects > article:first-of-type { padding-top: 4rem; border-top: 1px solid #e6e6e6; }
+article { max-width: 44rem; }
+.fold > article { padding-top: 4rem; border-top: 1px solid #e6e6e6; }
 article { margin: 0 0 3.5rem; }
 article h3 { margin: 0 0 .75rem; font-weight: 400; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; letter-spacing: -.015em; }
 article p { margin: 0 0 1rem; font-size: .8125rem; line-height: 1.7; }
@@ -89,6 +91,8 @@ footer p { margin: 0; max-width: 60em; }
 </head>
 <body>
 
+<main>
+<div class="fold">
 <header class="hero">
   <h1>Kim bygger ting <span class="nowrap">med AI.</span></h1>
 
@@ -99,8 +103,6 @@ footer p { margin: 0; max-width: 60em; }
     </ul>
   </div>
 </header>
-
-<main class="projects">
 
 <article id="tager-ai-dit-job">
   <div>
@@ -114,6 +116,7 @@ footer p { margin: 0; max-width: 60em; }
     <dt>Link</dt><dd><a href="https://tageraimitjob.dk">tageraimitjob.dk</a></dd>
   </dl>
 </article>
+</div>
 
 <article id="byens-entreprenor">
   <div>

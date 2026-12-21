@@ -13,13 +13,13 @@
 ### Tager AI dit job?
 - Type: Eget projekt (weekendprojekt)
 - År: 2026
+- Teknologi: Claude Code
 - Link: https://tageraimitjob.dk
 
 En side, der holder øje med, hvordan AI påvirker det danske arbejdsmarked, og samler tallene ét sted. Projektet begyndte med et simpelt spørgsmål.
 
 ### Hjemmeside til Byens Entreprenør
 - Type: Kundeprojekt, hjemmeside
-- Kunde: Byens Entreprenør, en lokal entreprenørvirksomhed
 - År: 2026
 - Teknologi: Framer
 - Link: https://byensentreprenor.dk
@@ -28,19 +28,17 @@ En hjemmeside, der viser, hvem virksomheden er, og hvad den laver. Fra opstart t
 
 ### Automatisk annoncering for Viborg Caravan Center
 - Type: Kundeprojekt, automatisering
-- Kunde: Viborg Caravan Center, forhandler af campingvogne
 - År: 2025
 - Teknologi: Python, Playwright, GitHub Actions, XML-feed
 - Link: https://github.com/kimhoyberg/gog-feed (kildekode)
 
-Et program, der hver time henter lageret fra kundens hjemmeside og automatisk opretter og opdaterer annoncerne på GulogGratis. Før blev hver campingvogn oprettet i hånden. Bygger på samme data som hjemmesiden nedenfor.
+Et program, der hver time henter lageret fra kundens hjemmeside og automatisk opretter og opdaterer annoncer på GulogGratis. Før blev hver campingvogn oprettet i hånden. Bygger på data fra hjemmesiden nedenfor.
 
 ### Hjemmeside til Viborg Caravan Center
 - Type: Kundeprojekt, hjemmeside med CMS
-- Kunde: Viborg Caravan Center, forhandler af campingvogne
 - År: 2025
 - Teknologi: Framer, Framer CMS
 - Link: https://viborg-caravancenter.dk
 
-En hjemmeside med indbygget CMS, hvor kunden selv opretter og redigerer de vogne, der er til salg. Samme data bruges til den automatiske annoncering ovenfor.
+En hjemmeside med indbygget CMS, hvor kunden selv opretter og redigerer de vogne, der er til salg. Samme data bruges til automatisk annoncering ovenfor.
 

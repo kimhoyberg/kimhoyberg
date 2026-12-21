@@ -44,7 +44,7 @@ a:hover { text-decoration-color: currentColor; }
 .muted, dt, h2 { color: var(--muted); }
 
 /* Første skærm */
-.hero { padding: var(--pad); padding-bottom: 4rem; }
+.hero { padding: calc(var(--pad) * 2) var(--pad) 4rem; }
 .hero > :not(h1) { max-width: 44rem; }
 .hero h1 { margin: 0 0 4rem; font-weight: 400; font-size: clamp(2.75rem, 7vw, 6.5rem); line-height: 1.02; letter-spacing: -.025em; }
 .hero .mono p { margin: 0; }
@@ -110,6 +110,7 @@ footer p { margin: 0; max-width: 60em; }
   <dl>
     <dt>År</dt><dd>2026</dd>
     <dt>Type</dt><dd>Eget projekt</dd>
+    <dt>Teknologi</dt><dd>Claude Code</dd>
     <dt>Link</dt><dd><a href="https://tageraimitjob.dk">tageraimitjob.dk</a></dd>
   </dl>
 </article>
@@ -122,7 +123,6 @@ footer p { margin: 0; max-width: 60em; }
   <dl>
     <dt>År</dt><dd>2026</dd>
     <dt>Type</dt><dd>Kundeprojekt, hjemmeside</dd>
-    <dt>Kunde</dt><dd>Byens Entreprenør</dd>
     <dt>Teknologi</dt><dd>Framer</dd>
     <dt>Link</dt><dd><a href="https://byensentreprenor.dk">byensentreprenor.dk</a></dd>
   </dl>
@@ -131,12 +131,11 @@ footer p { margin: 0; max-width: 60em; }
 <article id="automatisk-annoncering">
   <div>
     <h3>Automatisk annoncering for Viborg Caravan Center</h3>
-    <p>Et program, der hver time henter lageret fra kundens hjemmeside og automatisk opretter og opdaterer annoncerne på GulogGratis. Før blev hver campingvogn oprettet i hånden. Bygger på samme data som hjemmesiden nedenfor.</p>
+    <p>Et program, der hver time henter lageret fra kundens hjemmeside og automatisk opretter og opdaterer annoncer på GulogGratis. Før blev hver campingvogn oprettet i hånden. Bygger på data fra hjemmesiden nedenfor.</p>
   </div>
   <dl>
     <dt>År</dt><dd>2025</dd>
     <dt>Type</dt><dd>Kundeprojekt, automatisering</dd>
-    <dt>Kunde</dt><dd>Viborg Caravan Center</dd>
     <dt>Teknologi</dt><dd>Python, Playwright, GitHub Actions, XML-feed</dd>
     <dt>Kildekode</dt><dd><a href="https://github.com/kimhoyberg/gog-feed">github.com/kimhoyberg/gog-feed</a></dd>
   </dl>
@@ -145,12 +144,11 @@ footer p { margin: 0; max-width: 60em; }
 <article id="viborg-caravancenter">
   <div>
     <h3>Hjemmeside til Viborg Caravan Center</h3>
-    <p>En hjemmeside med indbygget CMS, hvor kunden selv opretter og redigerer de vogne, der er til salg. Samme data bruges til den automatiske annoncering ovenfor.</p>
+    <p>En hjemmeside med indbygget CMS, hvor kunden selv opretter og redigerer de vogne, der er til salg. Samme data bruges til automatisk annoncering ovenfor.</p>
   </div>
   <dl>
     <dt>År</dt><dd>2025</dd>
     <dt>Type</dt><dd>Kundeprojekt, hjemmeside med CMS</dd>
-    <dt>Kunde</dt><dd>Viborg Caravan Center</dd>
     <dt>Teknologi</dt><dd>Framer, Framer CMS</dd>
     <dt>Link</dt><dd><a href="https://viborg-caravancenter.dk">viborg-caravancenter.dk</a></dd>
   </dl>

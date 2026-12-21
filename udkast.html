@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kim Hoyberg (udkast)</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url("fonts/inter-400.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; font-display: swap; src: url("fonts/inter-700.woff2") format("woff2"); }
+@font-face { font-family: "Plex Mono"; font-weight: 400; font-display: swap; src: url("fonts/plex-mono-400.woff2") format("woff2"); }
+
+:root {
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: "Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --ink: #111;
+  --muted: #8a8a8a;
+  --line: #c4c4c4;
+  --pad: clamp(1.25rem, 8vw, 8rem);
+  --gap: 1.5rem;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6; }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-color: currentColor; }
+
+/* Monospace-lag: små versaler med luft mellem bogstaverne */
+.mono, .mono a, dl, h2 { font-family: var(--mono); font-size: .8125rem; line-height: 1.7; text-transform: uppercase; letter-spacing: .06em; font-weight: 400; }
+.muted, dt, h2 { color: var(--muted); }
+
+/* Første skærm */
+.hero { min-height: 100svh; padding: var(--pad); padding-bottom: 3rem; display: flex; flex-direction: column; justify-content: space-between; gap: 4rem; }
+.hero h1 { margin: auto 0; max-width: 19ch; font-weight: 400; font-size: clamp(2.5rem, 7.5vw, 6rem); line-height: 1.08; letter-spacing: -.025em; }
+.hero h1 a { text-decoration-thickness: .06em; text-underline-offset: .12em; }
+.hero p { margin: 0; }
+
+.cols { display: grid; grid-template-columns: 1fr; gap: var(--gap); }
+@media (min-width: 720px) {
+  .cols { grid-template-columns: 1fr 1fr; }
+  article dl { order: -1; grid-template-columns: 9rem minmax(0, 1fr); }
+}
+ul { list-style: none; margin: 0; padding: 0; }
+
+/* Projekter */
+.projects { padding: 0 var(--pad) 6rem; }
+h2 { margin: 0 0 var(--gap); padding-top: 3rem; border-top: 1px solid #e6e6e6; }
+article { margin: 0 0 4rem; }
+article h3 { margin: 0 0 1rem; font-weight: 400; font-size: clamp(1.5rem, 3vw, 2.25rem); line-height: 1.2; letter-spacing: -.015em; max-width: 24ch; }
+article p { margin: 0 0 var(--gap); font-size: 1.0625rem; max-width: 34em; }
+dl { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0 1rem; margin: 0; align-content: start; }
+dd { margin: 0; overflow-wrap: anywhere; }
+dd a { text-transform: none; letter-spacing: 0; }
+
+footer { padding: 0 var(--pad) var(--pad); }
+footer p { margin: 0; max-width: 60em; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <p class="mono">Kim Hoyberg. Digitalt værksted. Fokus: AI.</p>
+
+  <h1>Kim bygger <a href="#byens-entreprenor">hjemmesider</a>, <a href="#automatisk-annoncering">automatiseringer</a> og små <a href="#tager-ai-dit-job">digitale værktøjer</a>.</h1>
+
+  <div class="cols mono">
+    <div>
+      <p class="muted">Projekter</p>
+      <ul>
+        <li><a href="#tager-ai-dit-job">Tager AI dit job?</a></li>
+        <li><a href="#byens-entreprenor">Byens Entreprenør</a></li>
+        <li><a href="#automatisk-annoncering">Automatisk annoncering</a></li>
+        <li><a href="#viborg-caravancenter">Viborg Caravan Center</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="muted">Andre steder</p>
+      <ul>
+        <li><a href="https://github.com/kimhoyberg">GitHub</a></li>
+        <li><a href="llms.txt">Siden som Markdown</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main class="projects">
+<h2>Projekter</h2>
+
+<article id="tager-ai-dit-job" class="cols">
+  <div>
+    <h3>Tager AI dit job?</h3>
+    <p>En side, der holder øje med, hvordan AI påvirker det danske arbejdsmarked, og samler tallene ét sted. Projektet begyndte med et simpelt spørgsmål.</p>
+  </div>
+  <dl>
+    <dt>År</dt><dd>2026</dd>
+    <dt>Type</dt><dd>Eget projekt</dd>
+    <dt>Link</dt><dd><a href="https://tageraimitjob.dk">tageraimitjob.dk</a></dd>
+  </dl>
+</article>
+
+<article id="byens-entreprenor" class="cols">
+  <div>
+    <h3>Hjemmeside til Byens Entreprenør</h3>
+    <p>En hjemmeside, der viser, hvem virksomheden er, og hvad den laver. Fra opstart til online på tre uger.</p>
+  </div>
+  <dl>
+    <dt>År</dt><dd>2026</dd>
+    <dt>Type</dt><dd>Kundeprojekt, hjemmeside</dd>
+    <dt>Kunde</dt><dd>Byens Entreprenør</dd>
+    <dt>Teknologi</dt><dd>Framer</dd>
+    <dt>Link</dt><dd><a href="https://byensentreprenor.dk">byensentreprenor.dk</a></dd>
+  </dl>
+</article>
+
+<article id="automatisk-annoncering" class="cols">
+  <div>
+    <h3>Automatisk annoncering for Viborg Caravan Center</h3>
+    <p>Et program, der hver time henter lageret fra kundens hjemmeside og automatisk opretter og opdaterer annoncerne på GulogGratis. Før blev hver campingvogn oprettet i hånden. Bygger på samme data som hjemmesiden nedenfor.</p>
+  </div>
+  <dl>
+    <dt>År</dt><dd>2025</dd>
+    <dt>Type</dt><dd>Kundeprojekt, automatisering</dd>
+    <dt>Kunde</dt><dd>Viborg Caravan Center</dd>
+    <dt>Teknologi</dt><dd>Python, Playwright, GitHub Actions, XML-feed</dd>
+    <dt>Kildekode</dt><dd><a href="https://github.com/kimhoyberg/gog-feed">github.com/kimhoyberg/gog-feed</a></dd>
+  </dl>
+</article>
+
+<article id="viborg-caravancenter" class="cols">
+  <div>
+    <h3>Hjemmeside til Viborg Caravan Center</h3>
+    <p>En hjemmeside med indbygget CMS, hvor kunden selv opretter og redigerer de vogne, der er til salg. Samme data bruges til den automatiske annoncering ovenfor.</p>
+  </div>
+  <dl>
+    <dt>År</dt><dd>2025</dd>
+    <dt>Type</dt><dd>Kundeprojekt, hjemmeside med CMS</dd>
+    <dt>Kunde</dt><dd>Viborg Caravan Center</dd>
+    <dt>Teknologi</dt><dd>Framer, Framer CMS</dd>
+    <dt>Link</dt><dd><a href="https://viborg-caravancenter.dk">viborg-caravancenter.dk</a></dd>
+  </dl>
+</article>
+</main>
+
+<footer class="mono muted">
+  <p>Siden er skrevet som ren tekst, så den er nem at læse for både mennesker og sprogmodeller. Samme indhold findes som <a href="llms.txt">Markdown</a>. Senest opdateret <time datetime="2026-12-21">21. december 2026</time>.</p>
+</footer>
+
+</body>
+</html>

@@ -33,10 +33,12 @@ a:hover { text-decoration-color: currentColor; }
 .muted, dt, h2 { color: var(--muted); }
 
 /* Første skærm */
-.hero { padding: var(--pad); padding-bottom: 4rem; max-width: calc(44rem + 2 * var(--pad)); }
-.hero h1 { margin: 0 0 1rem; font-weight: 400; font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.05; letter-spacing: -.025em; }
+.hero { padding: var(--pad); padding-bottom: 4rem; }
+.hero > :not(h1) { max-width: 44rem; }
+.hero h1 { margin: 0 0 1rem; font-weight: 400; font-size: clamp(2.75rem, 7vw, 6.5rem); line-height: 1.02; letter-spacing: -.025em; }
 .hero .lede { margin: 0 0 4rem; max-width: 30em; font-size: 1.125rem; color: #555; }
 .hero .cols p { margin: 0; }
+.nowrap { white-space: nowrap; }
 
 .cols { display: grid; grid-template-columns: 1fr; gap: var(--gap); }
 @media (min-width: 720px) {
@@ -60,8 +62,8 @@ footer p { margin: 0; max-width: 60em; }
 <body>
 
 <header class="hero">
-  <h1>Et lille digitalt værksted.</h1>
-  <p class="lede">Kim Hoyberg. Jeg bygger hjemmesider, automatiseringer og små digitale værktøjer, ofte med hjælp fra AI.</p>
+  <h1>Kim bygger <span class="nowrap">AI-løsninger.</span></h1>
+  <p class="lede">Kim Hoyberg. Hjemmesider, automatiseringer og små digitale værktøjer, ofte med hjælp fra AI.</p>
 
   <div class="cols mono">
     <div>

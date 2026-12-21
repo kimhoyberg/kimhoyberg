@@ -34,6 +34,8 @@ a:hover { text-decoration-color: currentColor; }
 
 /* Første skærm */
 .hero { padding: calc(var(--pad) * 2) var(--pad) 4rem; }
+/* Skubber indholdet ned på høje skærme, så projekt to lige begynder i bunden af skærmen */
+.hero { padding-top: max(calc(var(--pad) * 2), calc(100vh - 44.5rem)); padding-top: max(calc(var(--pad) * 2), calc(100svh - 44.5rem)); }
 .hero > :not(h1) { max-width: 44rem; }
 .hero h1 { margin: 0 0 8rem; font-weight: 400; font-size: clamp(2.75rem, 7vw, 6.5rem); line-height: 1.02; letter-spacing: -.025em; }
 .hero .mono p { margin: 0; }

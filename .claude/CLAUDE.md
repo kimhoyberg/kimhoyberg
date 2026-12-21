@@ -13,6 +13,8 @@ Når indhold, tekst eller udseende på forsiden ændres, så opdatér i samme co
 - **Datoen "Opdateret"**: sæt den til dags dato i bunden af `index.html` (`<time datetime>` og tekst), i `llms.txt` og som `lastmod` i `sitemap.xml`.
 - **`fonts/`**: kun de skrifttyper, der faktisk bruges, med licensfiler (`OFL.txt` til Inter, `OFL-plex-mono.txt` til IBM Plex Mono).
 
+Toppen af `.hero` skubbes ned med `calc(100svh - 44.5rem)`, så titlen på projekt to lige begynder i bunden af skærmen. 44.5rem passer til det nuværende første projekt. Ændres første projekt eller toppen, så justér tallet, og mål, at projekt to begynder ca. 50 px over bunden på fx 1512×982 og 390×844.
+
 Tjek siden med et screenshot på computer (1280 px) og mobil (390 px), før du pusher.
 
 ## Udgivelse

@@ -36,13 +36,9 @@ a:hover { text-decoration-color: currentColor; }
 .hero { padding: var(--pad); padding-bottom: 4rem; }
 .hero > :not(h1) { max-width: 44rem; }
 .hero h1 { margin: 0 0 4rem; font-weight: 400; font-size: clamp(2.75rem, 7vw, 6.5rem); line-height: 1.02; letter-spacing: -.025em; }
-.hero .cols p { margin: 0; }
+.hero .mono p { margin: 0; }
 .nowrap { white-space: nowrap; }
 
-.cols { display: grid; grid-template-columns: 1fr; gap: var(--gap); }
-@media (min-width: 720px) {
-  .cols { grid-template-columns: 1fr 1fr; }
-}
 ul { list-style: none; margin: 0; padding: 0; }
 
 /* Projekter */
@@ -63,23 +59,13 @@ footer p { margin: 0; max-width: 60em; }
 <header class="hero">
   <h1>Kim bygger <span class="nowrap">AI-løsninger.</span></h1>
 
-  <div class="cols mono">
-    <div>
-      <p class="muted label">Projekter</p>
-      <ul>
-        <li><a href="#tager-ai-dit-job">Tager AI dit job?</a></li>
-        <li><a href="#byens-entreprenor">Byens Entreprenør</a></li>
-        <li><a href="#automatisk-annoncering">Automatisk annoncering</a></li>
-        <li><a href="#viborg-caravancenter">Viborg Caravan Center</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="muted label">Andre steder</p>
-      <ul>
-        <li><a href="https://github.com/kimhoyberg">GitHub</a></li>
-        <li><a href="llms.txt">Siden som Markdown</a></li>
-      </ul>
-    </div>
+  <div class="mono">
+    <p class="muted label">Andre steder</p>
+    <ul>
+      <li><a href="mailto:hey@kimhoyberg.com">hey@kimhoyberg.com</a></li>
+      <li><a href="https://github.com/kimhoyberg">GitHub</a></li>
+      <li><a href="llms.txt">Siden som Markdown</a></li>
+    </ul>
   </div>
 </header>
 

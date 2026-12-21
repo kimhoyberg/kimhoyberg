@@ -13,7 +13,7 @@ Når indhold, tekst eller udseende på forsiden ændres, så opdatér i samme co
 - **Datoen "Opdateret"**: sæt den til dags dato i bunden af `index.html` (`<time datetime>` og tekst), i `llms.txt` og som `lastmod` i `sitemap.xml`.
 - **`fonts/`**: kun de skrifttyper, der faktisk bruges, med licensfiler (`OFL.txt` til Inter, `OFL-plex-mono.txt` til IBM Plex Mono).
 
-Første skærm (`.fold`: titel, mail og første projekt) er mindst `100lvh + 1.5rem` høj, og indholdet står i bunden. Så begynder projekt to altid under kanten på både computer og telefon, uanset hvor lang teksten i første projekt er. Første projekt skal derfor altid ligge inde i `.fold`.
+Første skærm (`.fold`: titel, mail og første projekt) er mindst `100svh` høj (det synlige område), og indholdet står i bunden med 2rem luft under. Luften over titlen tilpasser sig, så alt til og med første projekt lige kan være på én skærm, og projekt to begynder under kanten. Første projekt skal derfor altid ligge inde i `.fold`.
 
 Tjek siden med et screenshot på computer (1280 px) og mobil (390 px), før du pusher.
 

@@ -34,9 +34,9 @@ a:hover { text-decoration-color: currentColor; }
 
 main { padding: 0 var(--pad) 6rem; }
 
-/* Første skærm: titel, mail og første projekt. Den er mindst lige så høj som skærmen,
-   og indholdet står i bunden, så projekt to altid begynder under kanten. */
-.fold { min-height: calc(100vh + 1.5rem); min-height: calc(100lvh + 1.5rem); display: flex; flex-direction: column; justify-content: flex-end; }
+/* Første skærm: titel, mail og første projekt fylder præcis én skærm (det synlige område),
+   med indholdet i bunden. Luften over titlen tilpasser sig automatisk. */
+.fold { min-height: 100vh; min-height: 100svh; padding-bottom: 2rem; margin-bottom: 1.5rem; display: flex; flex-direction: column; justify-content: flex-end; }
 .hero { padding: calc(var(--pad) * 2) 0 4rem; }
 
 .hero > :not(h1) { max-width: 44rem; }
@@ -48,7 +48,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 /* Projekter */
 article { max-width: 44rem; }
-.fold > article { padding-top: 4rem; border-top: 1px solid #e6e6e6; }
+.fold > article { margin-bottom: 0; padding-top: 4rem; border-top: 1px solid #e6e6e6; }
 article { margin: 0 0 3.5rem; }
 article h3 { margin: 0 0 .75rem; font-weight: 400; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; letter-spacing: -.015em; }
 article p { margin: 0 0 1rem; font-size: 1.0625rem; }

@@ -13,7 +13,7 @@ Når indhold, tekst eller udseende på forsiden ændres, så opdatér i samme co
 - **Datoen "Opdateret"**: sæt den til dags dato i bunden af `index.html` (`<time datetime>` og tekst), i `llms.txt` og som `lastmod` i `sitemap.xml`.
 - **`fonts/`**: kun de skrifttyper, der faktisk bruges, med licensfiler (`OFL.txt` til Inter, `OFL-plex-mono.txt` til IBM Plex Mono).
 
-Første skærm (`.fold`: titel, mail og første projekt) er mindst `100svh` høj (det synlige område), og indholdet står i bunden med 2rem luft under. Luften over titlen tilpasser sig, så alt til og med første projekt lige kan være på én skærm, og projekt to begynder under kanten. Første projekt skal derfor altid ligge inde i `.fold`.
+Første skærm (`.fold`: titel, mail og første projekt) fylder hele skærmen (`100lvh`), og indholdet står i bunden. Første projekt slutter 2rem over det synlige område (`100svh`), og projekt to begynder under skærmens kant. Det er nødvendigt, fordi Safari på iPhone viser indhold bag den svævende værktøjslinje i bunden. Luften over titlen tilpasser sig af sig selv. Første projekt skal derfor altid ligge inde i `.fold`.
 
 Tjek siden med et screenshot på computer (1280 px) og mobil (390 px), før du pusher.
 

@@ -47,13 +47,7 @@ main { padding: 0 var(--pad) 6rem; }
 
 /* Første skærm: titel, mail og første projekt fylder præcis én skærm (det synlige område),
    med indholdet i bunden. Luften over titlen tilpasser sig automatisk. */
-.fold { min-height: 100vh; padding-bottom: 2rem; margin-bottom: 1.5rem; display: flex; flex-direction: column; justify-content: flex-end; }
-/* Safari på iPhone viser indhold under den svævende værktøjslinje. Blokken fylder derfor hele
-   skærmen (lvh), mens første projekt slutter over værktøjslinjen (forskellen mellem lvh og svh). */
-@supports (height: 100lvh) {
-  /* Ekstra halv værktøjslinje som sikkerhedsmargen. På computer er lvh og svh ens, så intet ændres. */
-  .fold { min-height: calc(150lvh - 50svh); padding-bottom: calc(150lvh - 150svh + 2rem); }
-}
+.fold { min-height: 100vh; min-height: 100svh; padding-bottom: 2rem; margin-bottom: 1.5rem; display: flex; flex-direction: column; justify-content: flex-end; }
 .hero { padding: calc(var(--pad) * 2) 0 4rem; }
 
 .hero > :not(h1) { max-width: 44rem; }

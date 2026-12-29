@@ -20,6 +20,7 @@
   --line: #c4c4c4;
   --pad: clamp(1.25rem, 8vw, 8rem);
   --gap: 1.5rem;
+  --text: .8125rem;  /* brødtekst og monospace: 13px på mobil, 15px på computer (se nederst) */
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -28,7 +29,7 @@ a { color: inherit; text-decoration: underline; text-decoration-color: var(--lin
 a:hover { text-decoration-color: currentColor; }
 
 /* Monospace-lag: små versaler med luft mellem bogstaverne */
-.mono, dl { font-family: var(--mono); font-size: .8125rem; line-height: 1.7; font-weight: 400; }
+.mono, dl { font-family: var(--mono); font-size: var(--text); line-height: 1.7; font-weight: 400; }
 .label, dt { text-transform: uppercase; letter-spacing: .06em; }
 .muted, dt { color: var(--muted); }
 
@@ -51,12 +52,20 @@ article { max-width: 44rem; }
 .fold > article { margin-bottom: 0; padding-top: 4rem; border-top: 1px solid #e6e6e6; }
 article { margin: 0 0 3.5rem; }
 article h3 { margin: 0 0 .75rem; font-weight: 400; font-size: clamp(1.3125rem, 2.6vw, 1.75rem); line-height: 1.2; letter-spacing: -.015em; }
-article p { margin: 0 0 1rem; font-size: 1.0625rem; }
+article p { margin: 0 0 1rem; font-size: var(--text); line-height: 1.7; }
 dl { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0 1rem; margin: 0; align-content: start; }
 dd { margin: 0; overflow-wrap: anywhere; }
 
 footer { padding: 0 var(--pad) var(--pad); max-width: calc(44rem + 2 * var(--pad)); }
 footer p { margin: 0; max-width: 60em; }
+
+/* Computer: al brødtekst en tak større. Lidt mindre luft øverst, så første projekt stadig kan være på én skærm. */
+@media (min-width: 60rem) {
+  :root { --text: .9375rem; }
+  .fold > .hero { padding-top: calc(var(--pad) * 2 - 2rem); }
+  article p { text-wrap: pretty; }  /* undgå et enkelt ord alene på sidste linje */
+  dl { grid-template-columns: 7.5rem minmax(0, 1fr); }
+}
 </style>
 </head>
 <body>

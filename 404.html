@@ -68,16 +68,16 @@ footer p { margin: 0; max-width: 60em; }
 }
 
 /* Mobil: første skærm er kun titel og mail. Titlen står midt på det synlige område, stregen ses lige i bunden,
-   og første projekt begynder under kanten, også bag Safaris svævende værktøjslinje (forskellen mellem lvh og svh). */
+   og første projekt begynder under det synlige område (forskellen mellem lvh og svh er browserens værktøjslinje). */
 @media (max-width: 40rem) {
   .fold { display: block; min-height: 0; }
   .fold > .hero { display: grid; grid-template-rows: 1fr auto 1fr; min-height: calc(100vh - 1.5rem); min-height: calc(100svh - 1.5rem); padding: 1.5rem 0 0; }
   .fold > .hero h1 { grid-row: 2; margin: 0; }
   .fold > .hero .mono { grid-row: 3; align-self: end; margin: 3rem 0 4rem; }
   .fold > article { padding-top: max(4rem, calc(100lvh - 100svh + 2rem)); }
-  /* Kun iPhone: Safari viser også ca. 60px af siden under lvh, bag og under værktøjslinjen */
+  /* Kun iPhone: alt er rykket .875rem op med samme afstande, så første projekts titel lige er dækket af Safaris søgefelt */
   @supports (-webkit-touch-callout: none) {
-    .fold > article { padding-top: calc(100lvh - 100svh + 5.5rem); }
+    .fold > .hero { min-height: calc(100svh - 2.375rem); padding-top: .625rem; }
   }
 }
 </style>

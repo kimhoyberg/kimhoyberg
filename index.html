@@ -86,6 +86,10 @@ footer p { margin: 0; max-width: 60em; }
   .fold > .hero h1 { grid-row: 2; margin: 0; }
   .fold > .hero .mono { grid-row: 3; align-self: end; margin: 3rem 0 4rem; }
   .fold > article { padding-top: max(4rem, calc(100lvh - 100svh + 2rem)); }
+  /* Kun iPhone: Safari viser også ca. 60px af siden under lvh, bag og under værktøjslinjen */
+  @supports (-webkit-touch-callout: none) {
+    .fold > article { padding-top: calc(100lvh - 100svh + 5.5rem); }
+  }
 }
 </style>
 <link rel="canonical" href="https://kimhoyberg.com/">

@@ -15,7 +15,7 @@ Når indhold, tekst eller udseende på forsiden ændres, så opdatér i samme co
 
 Første skærm på computer (`.fold`: titel, mail og første projekt) er mindst `100svh` høj (det synlige område), og indholdet står i bunden med 2rem luft under. Luften over titlen tilpasser sig, så alt til og med første projekt lige kan være på én skærm, og projekt to begynder under kanten. Første projekt skal derfor altid ligge inde i `.fold`.
 
-På mobil (under 40rem) er første skærm kun titel og mail: titlen står midt på det synlige område (`100svh`), stregen ses 1.5rem over bunden, og første projekt er skjult under kanten, også bag Safaris svævende værktøjslinje.
+På mobil (under 40rem) er første skærm kun titel og mail: titlen står midt på det synlige område (`100svh`), stregen ses 1.5rem over bunden, og første projekt er lige præcis skjult under skærmens kant. Safari på iPhone viser ca. 60px af siden under `100lvh` (målt på 390×844: `svh` 699, `lvh` 738, siden begynder 47px nede), så iPhone har sin egen, større afstand under stregen (`@supports (-webkit-touch-callout: none)`).
 
 Tjek siden med et screenshot på computer (1280 px) og mobil (390 px), før du pusher.
 
